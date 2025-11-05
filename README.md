@@ -1,44 +1,43 @@
-# 🌿 Ismuhyahyah Farm & Plantation Website
+# 👗 Jihan Modiste – Website Penyewaan & Portofolio Baju Adat Pontianak
 
 ## 🖼 Preview
-![Ismuhyahyah Farm](https://github.com/rafi-zimraan/yahyaFarm/blob/main/assets/backgroundAPP.png)
+![Jihan Modiste Website](https://github.com/rafi-zimraan/jihanModiste/blob/main/assets/BG_BACKGROUND.png)
 
-Website resmi **PT. Ismuhyahyah AgroFarm** — perusahaan yang berfokus pada **pertanian modern, peternakan berkelanjutan, dan pengolahan hasil bumi organik**.  
-Dibangun menggunakan teknologi web dasar (**HTML, CSS, JavaScript**) dengan desain minimalis, modern, dan ramah pengguna.  
+Website resmi **Jihan Modiste** — platform penyewaan dan portofolio baju adat khas **Pontianak dan Kalimantan Barat**, menghadirkan keanggunan busana tradisional dalam kemasan modern dan profesional.  
+Dibangun menggunakan teknologi web dasar (**HTML, CSS, JavaScript**) dengan tampilan yang elegan, bersih, dan mudah digunakan.
 
-> 🧠 **Catatan:**  
-> Proyek ini dibuat sebagai bagian dari **Pelatihan Dasar Software Engineering - RevoU**.  
-> Tujuan proyek ini adalah untuk mengimplementasikan dasar-dasar HTML, CSS, dan JavaScript dalam membangun website informatif yang responsif dan menarik.
+> 🪡 **Catatan:**  
+> Proyek ini dikembangkan sebagai bagian dari portofolio bisnis dan pengembangan brand digital **Jihan Modiste**.  
+> Tujuannya adalah untuk memperkenalkan produk, layanan, dan koleksi baju adat kepada pelanggan dengan tampilan interaktif dan informatif.
 
-
-🔗 **Live Demo:** [https://rafi-zimraan.github.io/yahyaFarm/](https://rafi-zimraan.github.io/yahyaFarm/)
-
----
-
-## 🚀 Features
-
-- 🌾 **About Our Farm** – profil perusahaan dan visi-misi  
-- 🧑‍🌾 **Our Services** – informasi layanan pertanian, peternakan, & distribusi  
-- 🍉 **Gallery** – koleksi buah, tanaman, & hasil bumi  
-- 💬 **Testimonials** – ulasan pelanggan dan mitra  
-- 📞 **Contact Form** – kirim pesan langsung ke tim kami  
-- 🕒 **Operational Hours & Social Links** – informasi kontak dan jam kerja  
+🔗 **Live Website:** [https://rafi-zimraan.github.io/jihanmodiste/](https://rafi-zimraan.github.io/jihanmodiste/)
 
 ---
 
-## 🛠 Tech Stack
+## 🌸 Fitur Utama
 
-- **HTML5** – struktur halaman web  
-- **CSS3** – styling responsif dan layout modern  
-- **JavaScript (Vanilla)** – interaktivitas & efek ringan  
-- **GitHub Pages** – untuk hosting dan deployment gratis  
+- 👘 **Tentang Kami** – profil usaha dan sejarah Jihan Modiste  
+- 🧵 **Koleksi Baju Adat** – berbagai pilihan busana adat Pontianak dan daerah lainnya  
+- 🎉 **Layanan Sewa** – informasi lengkap mengenai paket dan prosedur penyewaan  
+- 💬 **Testimoni Pelanggan** – ulasan dari pelanggan dan mitra kerja  
+- 📸 **Galeri Foto** – dokumentasi hasil pemotretan dan acara  
+- 📞 **Kontak & Pemesanan** – form pemesanan cepat dan tautan WhatsApp  
+- 📍 **Alamat & Jam Operasional** – lokasi butik dan jadwal layanan
 
 ---
 
-## 📦 Getting Started
+## 🛠️ Teknologi yang Digunakan
+
+- **HTML5** – struktur dan konten utama situs  
+- **CSS3** – desain visual dan layout responsif  
+- **JavaScript (Vanilla)** – interaktivitas dan efek animasi ringan  
+- **GitHub Pages** – hosting dan deployment gratis  
+
+---
+
+## 🚀 Cara Menjalankan Proyek
 
 ### 1️⃣ Clone Repository
-
 ```bash
-git clone https://github.com/rafi-zimraan/yahyaFarm.git
-cd yahyaFarm
+git clone https://github.com/rafi-zimraan/jihanmodiste.git
+cd jihanmodiste
